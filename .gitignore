@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.python-version
+
+# Results & figures
+results/
+plots/
+
+# Env files
+.env
+env.sh
+
+# Tools
+.ruff_cache/
+.mypy_cache/
+
